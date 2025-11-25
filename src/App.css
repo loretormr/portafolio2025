@@ -1,0 +1,6 @@
+.mi-boton:hover {
+  background-color: #19bdb8; /* Ejemplo: un turquesa suave */
+  border-color: #19bdb8;
+  color: #fff;               /* Texto blanco en hover */
+  transition: background-color 0.2s, border-color 0.2s;
+}
